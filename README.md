@@ -2,8 +2,7 @@
 
 Participei do workshop **DevOps Nuvem** (23-24/05/2026), um curso intensivo onde
 construímos infraestrutura cloud completa usando AWS, Terraform, Kubernetes,
-Docker, GitHub Actions e ArgoCD — todo o ciclo apoiado por agentes de IA
-(Claude Code / opencode).
+Docker, GitHub Actions e ArgoCD.
 
 Este repositório é meu **registro pessoal de aprendizado**: o que estudei, o
 código que acompanhei, anotações e reflexões sobre como esse conhecimento me
